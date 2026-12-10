@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10T06:13:17.623Z",
+  "repo": "camsaudiovisual/premiere-plugins-releases",
+  "plugins": {
+    "com.netolab.vault": {
+      "id": "com.netolab.vault",
+      "slug": "kit-netolab",
+      "name": "Kit Netolab",
+      "version": "1.7.0",
+      "date": "2026-12-05",
+      "title": "Adicionar Arquivos nas Categorias",
+      "notes": [
+        "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
+      ],
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/kit-netolab-v1.7.0-update.zip",
+      "sha256": "f87b1be4e30788e46bbe9698641731b208fc2b7e750788f91dbe7883244a69e0",
+      "preservePaths": [],
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-kit-netolab-v1.7.0.zip"
+    },
+    "com.aplicapresets.panel": {
+      "id": "com.aplicapresets.panel",
+      "slug": "aplica-presets",
+      "name": "CAMS Presets",
+      "version": "1.7.0",
+      "date": "2026-12-09",
+      "title": "Atualização v1.7.0",
+      "notes": [
+        "Novo visual unificado CAMS Glass (Smoked Obsidian + botões Liquid Glass) em azul Sapphire.",
+        "Grade de botões refinada sem cortes horizontais e acesso rápido às Novidades pelo selo de versão no rodapé."
+      ],
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/aplica-presets-v1.7.0-update.zip",
+      "sha256": "a1bb5655af669e0ae16d38116bcdd9fea36cbddda76c5f9ac3d54d1496856c9f",
+      "preservePaths": [],
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-aplica-presets-v1.7.0.zip"
+    },
+    "com.cortestarget.panel": {
+      "id": "com.cortestarget.panel",
+      "slug": "cortes-target",
+      "name": "CAMS Cuts",
+      "version": "1.7.2",
+      "date": "2026-12-10",
+      "title": "Atualização v1.7.2",
+      "notes": [
+        "A sequência ativa volta a atualizar sozinha em todas as situações, inclusive com o painel sem foco.",
+        "Marcar e Criar sequências sempre usam a seleção atual da timeline."
+      ],
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/cortes-target-v1.7.2-update.zip",
+      "sha256": "c0b7d417e91c80e652eae2e7df0f22f3677fd6c0b95da4dda6ad03cdc764c664",
+      "preservePaths": [],
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-cortes-target-v1.7.2.zip"
+    },
+    "com.edittimer.pro": {
+      "id": "com.edittimer.pro",
+      "slug": "edittimer-pro",
+      "name": "CAMS Timer",
+      "version": "1.11.2",
+      "date": "2026-12-10",
+      "title": "Atualização v1.11.2",
+      "notes": [
+        "Monitor de atividade mais leve: usa um programa pequeno no lugar do PowerShell (cerca de 51 MB a menos)."
+      ],
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/edittimer-pro-v1.11.2-update.zip",
+      "sha256": "db72b61ad4e17786a4e5fccb568dcf14b89640d8e74e81fcebc0671d620cf01f",
+      "preservePaths": [],
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-edittimer-pro-v1.11.2.zip"
+    },
+    "com.cortefluido.panel": {
+      "id": "com.cortefluido.panel",
+      "slug": "corte-fluido",
+      "name": "CAMS Silence",
+      "version": "1.2.0",
+      "date": "2026-12-09",
+      "title": "Atualização v1.2.0",
+      "notes": [
+        "Novo visual unificado CAMS Glass (Smoked Obsidian + botões Liquid Glass) em laranja Signal Amber.",
+        "Abas e modos de corte unificados em cápsulas glass e forma de onda com destaque luminoso no topo dos silêncios."
+      ],
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/corte-fluido-v1.2.0-update.zip",
+      "sha256": "b1a0be124460289b7fc68fc614053526f7792d392b94d97de112ef5083e986a1",
+      "preservePaths": [],
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-corte-fluido-v1.2.0.zip"
+    },
+    "com.semfundo.premiere": {
+      "id": "com.semfundo.premiere",
+      "slug": "sem-fundo",
+      "name": "CAMS PNG",
+      "version": "1.8.3",
+      "date": "2026-12-10",
+      "title": "Atualização v1.8.3",
+      "notes": [
+        "Se o motor estava se desligando por falta de uso no instante em que você pediu um recorte, ele liga de novo e termina o recorte, sem mostrar erro.",
+        "O aviso de modelo instalado agora detecta arquivo de modelo incompleto e oferece baixar de novo."
+      ],
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/sem-fundo-v1.8.3-update.zip",
+      "sha256": "898451e272746aa14378083ffadf32f4fac273a275520cd75ab067924693cbfe",
+      "preservePaths": [
+        "engine/node.exe",
+        "engine/node_modules",
+        "models"
+      ],
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-sem-fundo-v1.8.3.zip"
+    },
+    "com.cams.premiere": {
+      "id": "com.cams.premiere",
+      "slug": "cams",
+      "name": "CAMS Studio",
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "title": "Atualização v1.0.0",
+      "notes": [
+        "Primeira versão estável do CAMS Studio reunindo Presets, Cuts, Silence, PNG e Timer em um único painel CEP.",
+        "Um único processo Chromium para as 5 ferramentas, com motor do PNG sob demanda e monitoramento leve no Timer.",
+        "Visual unificado sem desfoque, contraste revisado em todas as abas e migração reversível dos plugins antigos."
+      ],
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/cams-v1.0.0-update.zip",
+      "sha256": "4a64049fef4faaa90fc967ada2792597a6c9181224f3e3b40db61f6a2c1fc4a6",
+      "preservePaths": [],
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-cams-v1.0.0.zip"
+    }
+  }
+}
