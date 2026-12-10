@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T06:13:17.623Z",
+  "updatedAt": "2026-12-10T18:02:03.899Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/kit-netolab-v1.7.0-update.zip",
-      "sha256": "f87b1be4e30788e46bbe9698641731b208fc2b7e750788f91dbe7883244a69e0",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/kit-netolab-v1.7.0-update.zip",
+      "sha256": "1e07621ef95185e3c8a7f72e088456947b6afe45c456c888c69c8584ad81b306",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,18 +105,18 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "date": "2026-12-10",
-      "title": "Atualização v1.0.0",
+      "title": "Atualização v1.1.0",
       "notes": [
-        "Primeira versão estável do CAMS Studio reunindo Presets, Cuts, Silence, PNG e Timer em um único painel CEP.",
-        "Um único processo Chromium para as 5 ferramentas, com motor do PNG sob demanda e monitoramento leve no Timer.",
-        "Visual unificado sem desfoque, contraste revisado em todas as abas e migração reversível dos plugins antigos."
+        "Versão para macOS: painel, diagnóstico e abas leem e gravam em ~/Library/Application Support, com instalador próprio para Mac.",
+        "No Mac o motor de IA usa o Node do próprio instalador e o botão de pasta abre no Finder. Colar da área de transferência no Mac usa Cmd+V.",
+        "No Mac o monitor de atividade do Windows fica desligado; projetos e tempo seguem normais."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/cams-v1.0.0-update.zip",
-      "sha256": "4a64049fef4faaa90fc967ada2792597a6c9181224f3e3b40db61f6a2c1fc4a6",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/cams-v1.1.0-update.zip",
+      "sha256": "8115c31a83c582eb7b4ec2af03a79072cca8bb6ed2f518b3f84ac927d6dbf7ba",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/transicao-cams-v1/Instalar-cams-v1.0.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/Instalar-cams-v1.1.0.zip"
     }
   }
 }
