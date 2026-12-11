@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:02:03.899Z",
+  "updatedAt": "2026-12-11T17:51:51.460Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/kit-netolab-v1.7.0-update.zip",
-      "sha256": "1e07621ef95185e3c8a7f72e088456947b6afe45c456c888c69c8584ad81b306",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/kit-netolab-v1.7.0-update.zip",
+      "sha256": "6e9b65c954545adc828e0f4f662c5292190f5e5fbdc0d1da2dbfdd00a465b8d4",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,18 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "1.1.0",
-      "date": "2026-12-10",
-      "title": "Atualização v1.1.0",
+      "version": "1.11.0",
+      "date": "2026-12-11",
+      "title": "Atualização v1.11.0",
       "notes": [
-        "Versão para macOS: painel, diagnóstico e abas leem e gravam em ~/Library/Application Support, com instalador próprio para Mac.",
-        "No Mac o motor de IA usa o Node do próprio instalador e o botão de pasta abre no Finder. Colar da área de transferência no Mac usa Cmd+V.",
-        "No Mac o monitor de atividade do Windows fica desligado; projetos e tempo seguem normais."
+        "Detecta sozinho o SRT que está na timeline (clipe .srt ou .srt/.whisper.json ao lado da mídia), já busca os palavrões e ao aplicar insere o beep + muta a voz no tempo certo, sem abrir o Explorar. Botão \"SRT da timeline\" para redetectar."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/cams-v1.1.0-update.zip",
-      "sha256": "8115c31a83c582eb7b4ec2af03a79072cca8bb6ed2f518b3f84ac927d6dbf7ba",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/cams-v1.11.0-update.zip",
+      "sha256": "8cc209c12b7cd15c9f3ca791d9dffc8593a122c42251ea02d0db20cefb0e2278",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.10/Instalar-cams-v1.1.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/Instalar-cams-v1.11.0.zip"
     }
   }
 }
