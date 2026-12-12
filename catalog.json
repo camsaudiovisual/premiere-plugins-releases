@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T17:51:51.460Z",
+  "updatedAt": "2026-12-12T15:34:51.132Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/kit-netolab-v1.7.0-update.zip",
-      "sha256": "6e9b65c954545adc828e0f4f662c5292190f5e5fbdc0d1da2dbfdd00a465b8d4",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/kit-netolab-v1.7.0-update.zip",
+      "sha256": "1aa872dfe1366f5d2b2a824e63b2b17a3104fec9f9c7c72b4994a0caa2f1709a",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,16 +105,17 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "1.11.0",
-      "date": "2026-12-11",
-      "title": "Atualização v1.11.0",
+      "version": "1.15.1",
+      "date": "2026-12-12",
+      "title": "Atualização v1.15.1",
       "notes": [
-        "Detecta sozinho o SRT que está na timeline (clipe .srt ou .srt/.whisper.json ao lado da mídia), já busca os palavrões e ao aplicar insere o beep + muta a voz no tempo certo, sem abrir o Explorar. Botão \"SRT da timeline\" para redetectar."
+        "Cuts: enquadramento sem fresta na lateral e sem pulinhos de menos de 1% na tela",
+        "Cuts: cada clipe usa a própria transcrição na legenda"
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/cams-v1.11.0-update.zip",
-      "sha256": "8cc209c12b7cd15c9f3ca791d9dffc8593a122c42251ea02d0db20cefb0e2278",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/cams-v1.15.1-update.zip",
+      "sha256": "9178253def19692999bdb850c042974a36bd5c6d94de21fef096d43d172706bb",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.11/Instalar-cams-v1.11.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/Instalar-cams-v1.15.1.zip"
     }
   }
 }
