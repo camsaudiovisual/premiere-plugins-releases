@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T15:34:51.132Z",
+  "updatedAt": "2026-12-13T00:59:50.919Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,17 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "1.15.1",
+      "version": "1.17.1",
       "date": "2026-12-12",
-      "title": "Atualização v1.15.1",
+      "title": "Atualização v1.17.1",
       "notes": [
-        "Cuts: enquadramento sem fresta na lateral e sem pulinhos de menos de 1% na tela",
-        "Cuts: cada clipe usa a própria transcrição na legenda"
+        "Profanity: botão SRT da timeline removido; carregue ou cole o arquivo .srt"
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/cams-v1.15.1-update.zip",
-      "sha256": "9178253def19692999bdb850c042974a36bd5c6d94de21fef096d43d172706bb",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12-2/cams-v1.17.1-update.zip",
+      "sha256": "43b6f3c56b3815e262201f48c947e193e62cd4a8ca165f628006ad1f64044159",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/Instalar-cams-v1.15.1.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12-2/Instalar-cams-v1.17.1.zip"
     }
   }
 }
