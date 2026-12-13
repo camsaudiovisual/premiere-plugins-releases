@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T17:35:32.442Z",
+  "updatedAt": "2026-12-13T19:14:50.299Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,19 +105,18 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "1.18.0",
+      "version": "2.0.0",
       "date": "2026-12-13",
-      "title": "Atualização v1.18.0",
+      "title": "Atualização v2.0.0",
       "notes": [
-        "Visual P5 Dark (Estúdio) aplicado em todo o CAMS Studio: logo CaMS recortada, tipografia Anton + Barlow Condensed offline, bordas secas, sombras duras e destaque vermelho color-safe para edição",
-        "Timer: novo personagem do Caio na estética Persona 5 com 5 expressões progressivas (1H Animado a 5H Dormindo) em balão de diálogo P5",
-        "Todas as ferramentas harmonizadas com os tokens P5 Dark mantendo controles numéricos, sliders, waveform e listas 100% retos e legíveis",
-        "macOS: corrigida a tela preta ao abrir o painel no Premiere Pro (removidas as flags legadas --disable-gpu/--disable-gpu-compositing incompatíveis com CEP 12 no Mac e limpeza automática do cache CEP no instalador)"
+        "Modo vermelho (P5 Crimson): botão sol/lua no topo alterna entre o escuro de estúdio e o layout vermelho e grafite, em todas as ferramentas, e lembra a escolha",
+        "SFX: navegador integrado do MyInstants (Brasil) com busca, controle flutuante de volume de prévia e botão + Add em cada efeito sonoro para baixar e inserir direto no cursor da timeline em uma trilha de áudio livre (sem sobrescrever áudio existente)",
+        "Timer: o card PNG gerado ao finalizar um projeto agora segue a estética Persona 5 Dark (tarja PROJETO FINALIZADO, cronômetro em placa branca com dois-pontos vermelhos, cartões inclinados, assinatura CaMS / TIMER e recorte diagonal para Reels 9:16 ou quadro cut-in P5 para vídeos 16:9)"
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13/cams-v1.18.0-update.zip",
-      "sha256": "123bf958fad3ceed346dab9ce2eb23b649bc5b68f8b80427c114a844dcddcc5b",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13-2/cams-v2.0.0-update.zip",
+      "sha256": "bd9301e5365aa7051646c48ce76b33d56de193c44393ceb10949cbe1d44a8c4b",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13/Instalar-cams-v1.18.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13-2/Instalar-cams-v2.0.0.zip"
     }
   }
 }
