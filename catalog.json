@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T00:59:50.919Z",
+  "updatedAt": "2026-12-13T17:35:32.442Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,16 +105,19 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "1.17.1",
-      "date": "2026-12-12",
-      "title": "Atualização v1.17.1",
+      "version": "1.18.0",
+      "date": "2026-12-13",
+      "title": "Atualização v1.18.0",
       "notes": [
-        "Profanity: botão SRT da timeline removido; carregue ou cole o arquivo .srt"
+        "Visual P5 Dark (Estúdio) aplicado em todo o CAMS Studio: logo CaMS recortada, tipografia Anton + Barlow Condensed offline, bordas secas, sombras duras e destaque vermelho color-safe para edição",
+        "Timer: novo personagem do Caio na estética Persona 5 com 5 expressões progressivas (1H Animado a 5H Dormindo) em balão de diálogo P5",
+        "Todas as ferramentas harmonizadas com os tokens P5 Dark mantendo controles numéricos, sliders, waveform e listas 100% retos e legíveis",
+        "macOS: corrigida a tela preta ao abrir o painel no Premiere Pro (removidas as flags legadas --disable-gpu/--disable-gpu-compositing incompatíveis com CEP 12 no Mac e limpeza automática do cache CEP no instalador)"
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12-2/cams-v1.17.1-update.zip",
-      "sha256": "43b6f3c56b3815e262201f48c947e193e62cd4a8ca165f628006ad1f64044159",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13/cams-v1.18.0-update.zip",
+      "sha256": "123bf958fad3ceed346dab9ce2eb23b649bc5b68f8b80427c114a844dcddcc5b",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12-2/Instalar-cams-v1.17.1.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13/Instalar-cams-v1.18.0.zip"
     }
   }
 }
