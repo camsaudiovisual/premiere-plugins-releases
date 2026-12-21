@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:05:19.576Z",
+  "updatedAt": "2026-12-21T13:29:07.566Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-3/kit-netolab-v1.7.0-update.zip",
-      "sha256": "64623a76c8dc2d3158cb1c3790245bfef9471ac8cd7f351f5c87cf6b4bc49158",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/kit-netolab-v1.7.0-update.zip",
+      "sha256": "2411b24cb1dd043c4e654110dd662e4aa8b25c015e125199abc66d1117ea6b0b",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-3/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,20 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.15.0",
+      "version": "2.15.2",
       "date": "2026-12-21",
-      "title": "Atualização v2.15.0",
+      "title": "Atualização v2.15.2",
       "notes": [
-        "Paleta de comandos rápida (Ctrl+K) para abrir qualquer ferramenta ou alternar tema/novidades sem tirar a mão do teclado, além da Agent Island flutuante mostrando ações ao vivo do MCP em outras abas.",
-        "Micro-transições (Transitions.dev) e componentes Gelatin UI + affectUI integrados ao tema P5 Dark e P5 Crimson: indicador deslizante nas abas segmentadas, Toast, Thinking States, Agent Plan, Approval Card, Error Shake e Copy Button.",
-        "Clipper: linha do tempo visual dos cortes com destaque de sobreposições (beUI Timeline), barra inline de ações de seleção (Inverter / Desmarcar), limpeza com dissolve no texto e progresso em etapas (Thinking + Agent Plan) ao gerar momentos com IA.",
-        "Timer: gráfico de barras interativo no Relatório com Apache ECharts (estilo EvilCharts adaptado ao tema P5 Dark e Crimson) e botão Zerar com proteção \"Segure para confirmar\" (Hold Button).",
-        "Restaurar IA (Upscale) e PNG (Sem Fundo): comparador Antes/Depois padronizado no visual P5 com navegação por teclado (setas ±5% e Shift ±1%)."
+        "Organizar: removido o campo de regras e a etapa de prévia; agora basta clicar em \"Organizar projeto\" para separar as mídias automaticamente e ver o resumo por pasta (ou o aviso de que tudo já está em dia)."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-3/cams-v2.15.0-update.zip",
-      "sha256": "d8ad0131689d895a4911304ac02d923dd0466ff0be3506dfccd5e5634b69fdbc",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/cams-v2.15.2-update.zip",
+      "sha256": "74a63b4aeef670a826f3b2b18307b9b375e135c9a068b8ed19dc62d7ce393a7b",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-3/Instalar-cams-v2.15.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/Instalar-cams-v2.15.2.zip"
     }
   }
 }
