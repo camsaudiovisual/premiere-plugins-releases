@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:23:27.563Z",
+  "updatedAt": "2026-12-21T06:55:59.878Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/kit-netolab-v1.7.0-update.zip",
-      "sha256": "625e601c5a5859f7be8032e6ef322c451bf9e530b0a47a23cbc03a25a0d40a16",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-2/kit-netolab-v1.7.0-update.zip",
+      "sha256": "f1466fe4d49c7cc30a042b6b59626c644b55426891fd7744499a86f4187ab2d9",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-2/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,16 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.13.1",
+      "version": "2.14.0",
       "date": "2026-12-21",
-      "title": "Atualização v2.13.1",
+      "title": "Atualização v2.14.0",
       "notes": [
-        "Atualizador automático: pula arquivos inalterados (evitando erro falso de permissão quando o etmonitor.exe está rodando), troca binários em uso via renomeação no Windows e diferencia erro de arquivo em uso."
+        "Clipper: a aba Cuts agora se chama Clipper, para não confundir com o app CAMS Cortes. Seus ajustes salvos continuam valendo e os marcadores antigos ainda podem ser limpos pelo painel."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/cams-v2.13.1-update.zip",
-      "sha256": "575df26e540e6eb8e107d8d9edbf466f3240a377e52f02f358172b7bf76627b0",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-2/cams-v2.14.0-update.zip",
+      "sha256": "bc2dcbe6a98df9a0b3eafb879177185c16f4452c34c10831d842d3258a6e27e6",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/Instalar-cams-v2.13.1.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-2/Instalar-cams-v2.14.0.zip"
     }
   }
 }
