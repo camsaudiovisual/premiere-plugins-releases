@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:12:45.240Z",
+  "updatedAt": "2026-12-21T06:23:27.563Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/kit-netolab-v1.7.0-update.zip",
-      "sha256": "e177006b1e8d8d58e077b0e73ec2d69011fe69ee4b3c1f7c08824a338a685512",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/kit-netolab-v1.7.0-update.zip",
+      "sha256": "625e601c5a5859f7be8032e6ef322c451bf9e530b0a47a23cbc03a25a0d40a16",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,19 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.13.0",
+      "version": "2.13.1",
       "date": "2026-12-21",
-      "title": "Atualização v2.13.0",
+      "title": "Atualização v2.13.1",
       "notes": [
-        "Biblioteca compartilhada affectUI (MIT) no tema P5 Dark e P5 Crimson: Tooltips rápidos com Kbd na casca global e chips de filtro com contagem e Limpar no histórico de Novidades.",
-        "IA (MCP): histórico de ações atualizado com Tool Call Cards expansíveis (argumentos, retorno, cópia em 1 clique e timer ao vivo) e Empty State padronizado.",
-        "Legendas, Level e Restaurar IA: novo Progress Tracker de etapas com Shimmer Loader e Empty State padronizado; Silence ganhou Number Input com botões −/+ de repetição contínua (dB).",
-        "Timer e badge do rodapé: relógio e totais com Number Ticker (rolagem suave por dígito respeitando movimento reduzido)."
+        "Atualizador automático: pula arquivos inalterados (evitando erro falso de permissão quando o etmonitor.exe está rodando), troca binários em uso via renomeação no Windows e diferencia erro de arquivo em uso."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/cams-v2.13.0-update.zip",
-      "sha256": "33f2e365b152bde43a0cecbd6727de503a951c7f6da8afc00345c91469806992",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/cams-v2.13.1-update.zip",
+      "sha256": "575df26e540e6eb8e107d8d9edbf466f3240a377e52f02f358172b7bf76627b0",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/Instalar-cams-v2.13.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-1/Instalar-cams-v2.13.1.zip"
     }
   }
 }
