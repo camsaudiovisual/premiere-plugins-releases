@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:04:41.856Z",
+  "updatedAt": "2026-12-21T06:12:45.240Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/kit-netolab-v1.7.0-update.zip",
-      "sha256": "1aa872dfe1366f5d2b2a824e63b2b17a3104fec9f9c7c72b4994a0caa2f1709a",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/kit-netolab-v1.7.0-update.zip",
+      "sha256": "e177006b1e8d8d58e077b0e73ec2d69011fe69ee4b3c1f7c08824a338a685512",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.12/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,18 +105,19 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.4.0",
-      "date": "2026-12-13",
-      "title": "Atualização v2.4.0",
+      "version": "2.13.0",
+      "date": "2026-12-21",
+      "title": "Atualização v2.13.0",
       "notes": [
-        "Use o botão ao lado da versão no rodapé para verificar e instalar atualizações do CAMS Studio.",
-        "Upscale: amplia e restaura fotos antigas 2×, 3× ou 4× com Real-ESRGAN (Upscayl) na GPU, sem internet, com fila, progresso e comparação antes/depois",
-        "Upscale: com clipes selecionados, a versão ampliada entra acima do clipe com o mesmo tamanho na tela, mantendo os keyframes de movimento (Ken Burns)"
+        "Biblioteca compartilhada affectUI (MIT) no tema P5 Dark e P5 Crimson: Tooltips rápidos com Kbd na casca global e chips de filtro com contagem e Limpar no histórico de Novidades.",
+        "IA (MCP): histórico de ações atualizado com Tool Call Cards expansíveis (argumentos, retorno, cópia em 1 clique e timer ao vivo) e Empty State padronizado.",
+        "Legendas, Level e Restaurar IA: novo Progress Tracker de etapas com Shimmer Loader e Empty State padronizado; Silence ganhou Number Input com botões −/+ de repetição contínua (dB).",
+        "Timer e badge do rodapé: relógio e totais com Number Ticker (rolagem suave por dígito respeitando movimento reduzido)."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13-3/cams-v2.4.0-update.zip",
-      "sha256": "08033b50a57e9ba8e539338a39720cd0375c5ee6082b2fd820390017b7d867e0",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/cams-v2.13.0-update.zip",
+      "sha256": "33f2e365b152bde43a0cecbd6727de503a951c7f6da8afc00345c91469806992",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.13-3/Instalar-cams-v2.4.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21/Instalar-cams-v2.13.0.zip"
     }
   }
 }
