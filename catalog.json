@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:29:07.566Z",
+  "updatedAt": "2026-12-23T15:52:10.390Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -13,10 +13,10 @@
       "notes": [
         "Adicione um ou vários arquivos em qualquer categoria ou subpasta dos packs: botão + na barra lateral ou \"Adicionar arquivo\" no topo da categoria. O arquivo é copiado para a pasta, o original fica intacto e nada é sobrescrito."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/kit-netolab-v1.7.0-update.zip",
-      "sha256": "2411b24cb1dd043c4e654110dd662e4aa8b25c015e125199abc66d1117ea6b0b",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.5/kit-netolab-v1.7.0-update.zip",
+      "sha256": "dcfd1aa3b7d0761f9ce5de496119afe966622e18803c3abbb63ec804c699b8e0",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/Instalar-kit-netolab-v1.7.0.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.5/Instalar-kit-netolab-v1.7.0.zip"
     },
     "com.aplicapresets.panel": {
       "id": "com.aplicapresets.panel",
@@ -105,16 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.15.2",
-      "date": "2026-12-21",
-      "title": "Atualização v2.15.2",
+      "version": "2.15.5",
+      "date": "2026-12-23",
+      "title": "Atualização v2.15.5",
       "notes": [
-        "Organizar: removido o campo de regras e a etapa de prévia; agora basta clicar em \"Organizar projeto\" para separar as mídias automaticamente e ver o resumo por pasta (ou o aviso de que tudo já está em dia)."
+        "Copia Cola: copie uma imagem no navegador e cole direto na timeline na posição atual do indicador."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/cams-v2.15.2-update.zip",
-      "sha256": "74a63b4aeef670a826f3b2b18307b9b375e135c9a068b8ed19dc62d7ce393a7b",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.5/cams-v2.15.5-update.zip",
+      "sha256": "de96303c5cfaf0467026e0548c00461da0189b30f24b12a72f624400ee1c1a36",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2026.12.21-4/Instalar-cams-v2.15.2.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.5/Instalar-cams-v2.15.5.zip"
     }
   }
 }
