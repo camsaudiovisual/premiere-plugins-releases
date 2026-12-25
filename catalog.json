@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:22:20.684Z",
+  "updatedAt": "2026-12-25T17:03:30.188Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,16 +105,17 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.15.8",
-      "date": "2026-12-23",
-      "title": "Atualização v2.15.8",
+      "version": "2.15.9",
+      "date": "2026-12-25",
+      "title": "Atualização v2.15.9",
       "notes": [
-        "Removidos os plugins Copia Cola, Level, Versões e a extensão Títulos Virais."
+        "O Copia Cola voltou. Copie uma imagem e cole na posição do indicador na timeline.",
+        "No Windows, a prévia automática só salva a imagem quando você clica em Colar na timeline."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.8/cams-v2.15.8-update.zip",
-      "sha256": "d6d9c5cf5886d4b8027d2529b3bb89eac4535691cceb64938298cc6a176f59a2",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.9/cams-v2.15.9-update.zip",
+      "sha256": "721517f2ac6019f69e2f7b07f4d09989a0b9790a449f2238946c9b0e9c5a907d",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.8/Instalar-cams-v2.15.8.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.9/Instalar-cams-v2.15.9.zip"
     }
   }
 }
