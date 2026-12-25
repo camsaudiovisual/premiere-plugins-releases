@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:03:30.188Z",
+  "updatedAt": "2026-12-25T17:08:43.575Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,17 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.15.9",
+      "version": "2.15.10",
       "date": "2026-12-25",
-      "title": "Atualização v2.15.9",
+      "title": "Atualização v2.15.10",
       "notes": [
-        "O Copia Cola voltou. Copie uma imagem e cole na posição do indicador na timeline.",
-        "No Windows, a prévia automática só salva a imagem quando você clica em Colar na timeline."
+        "Corrigido o erro “aba desconhecida” ao abrir o Copia Cola após atualizar o CAMS Studio com o Premiere aberto."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.9/cams-v2.15.9-update.zip",
-      "sha256": "721517f2ac6019f69e2f7b07f4d09989a0b9790a449f2238946c9b0e9c5a907d",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.10/cams-v2.15.10-update.zip",
+      "sha256": "f214e79b3fedd21351140f20bc5c13ea9fe74d516122eb896478fa3b6c5a5744",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.9/Instalar-cams-v2.15.9.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.10/Instalar-cams-v2.15.10.zip"
     }
   }
 }
