@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:08:43.575Z",
+  "updatedAt": "2026-12-26T03:07:43.913Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,16 +105,17 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.15.10",
+      "version": "2.16.2",
       "date": "2026-12-25",
-      "title": "Atualização v2.15.10",
+      "title": "Atualização v2.16.2",
       "notes": [
-        "Corrigido o erro “aba desconhecida” ao abrir o Copia Cola após atualizar o CAMS Studio com o Premiere aberto."
+        "Tracker: opção Aninhar ao aplicar em Próprio vídeo (escolha lembrada) para ajustar Posição e Escala por fora sem mexer nos keyframes.",
+        "Tracker: proteção reforçada contra obstruções graduais para não seguir o fundo nem outro objeto quando o alvo some."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.10/cams-v2.15.10-update.zip",
-      "sha256": "f214e79b3fedd21351140f20bc5c13ea9fe74d516122eb896478fa3b6c5a5744",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.2/cams-v2.16.2-update.zip",
+      "sha256": "135786926017dfe1c3b11e13f6f58d68fc7e6fd3a8be24ae04ddc4990a36f7b4",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.15.10/Instalar-cams-v2.15.10.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.2/Instalar-cams-v2.16.2.zip"
     }
   }
 }
