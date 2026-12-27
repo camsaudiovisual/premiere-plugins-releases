@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T03:07:43.913Z",
+  "updatedAt": "2026-12-27T21:13:42.711Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,17 +105,16 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.16.2",
-      "date": "2026-12-25",
-      "title": "Atualização v2.16.2",
+      "version": "2.16.3",
+      "date": "2026-12-27",
+      "title": "Atualização v2.16.3",
       "notes": [
-        "Tracker: opção Aninhar ao aplicar em Próprio vídeo (escolha lembrada) para ajustar Posição e Escala por fora sem mexer nos keyframes.",
-        "Tracker: proteção reforçada contra obstruções graduais para não seguir o fundo nem outro objeto quando o alvo some."
+        "Corrigido o erro de sintaxe que impedia abrir Organizar e Importar link no Premiere."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.2/cams-v2.16.2-update.zip",
-      "sha256": "135786926017dfe1c3b11e13f6f58d68fc7e6fd3a8be24ae04ddc4990a36f7b4",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.3/cams-v2.16.3-update.zip",
+      "sha256": "622c4492e79ed856345933db3d0fbdd1aaa97954291ab30f1a48f0980f1ab18a",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.2/Instalar-cams-v2.16.2.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.3/Instalar-cams-v2.16.3.zip"
     }
   }
 }
