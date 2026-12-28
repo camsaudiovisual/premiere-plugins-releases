@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:13:42.711Z",
+  "updatedAt": "2026-12-28T14:54:57.169Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -105,16 +105,23 @@
       "id": "com.cams.premiere",
       "slug": "cams",
       "name": "CAMS Studio",
-      "version": "2.16.3",
-      "date": "2026-12-27",
-      "title": "Atualização v2.16.3",
+      "version": "2.17.0",
+      "date": "2026-12-28",
+      "title": "Atualização v2.17.0",
       "notes": [
-        "Corrigido o erro de sintaxe que impedia abrir Organizar e Importar link no Premiere."
+        "Organizar ganhou uma prévia para conferir quais itens serão movidos antes de aplicar a organização.",
+        "As 18 ferramentas ficaram mais fáceis de encontrar em painéis estreitos. A busca aceita palavras sem acento e navegação por teclado.",
+        "Emoji Drop mostra mais opções. Copia Cola exibe as dimensões da imagem e Timer permite cancelar confirmações com Esc.",
+        "Clipper e Legendas exibem melhor o progresso. A aba IA atualiza o estado da conexão e preserva o foco na atividade aberta.",
+        "Music mostra o progresso da análise e converte um quadro por vez. Thumbnail confere a sequência antes de inserir a capa.",
+        "Presets reconhece a camada de ajuste do projeto. Silence calcula cortes com a taxa de quadros da sequência e avisa sobre trilhas bloqueadas.",
+        "Tracker, Profanity, PNG, SFX e Restaurar IA verificam o destino antes de editar. Cancelar a geração evita importações tardias.",
+        "Safe Zones preserva clipes com nomes parecidos. Importar link valida o intervalo e o SRT mantém palavras que começam no mesmo instante."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.3/cams-v2.16.3-update.zip",
-      "sha256": "622c4492e79ed856345933db3d0fbdd1aaa97954291ab30f1a48f0980f1ab18a",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.17.0/cams-v2.17.0-update.zip",
+      "sha256": "e861bcc502ee569801305f7fba0b58f7cb19423f90b49ae211b7870d649c181d",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.16.3/Instalar-cams-v2.16.3.zip"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.17.0/Instalar-cams-v2.17.0.zip"
     }
   }
 }
