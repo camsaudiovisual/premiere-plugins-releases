@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:57:06.315Z",
+  "updatedAt": "2027-01-02T03:43:31.510Z",
   "repo": "camsaudiovisual/premiere-plugins-releases",
   "plugins": {
     "com.netolab.vault": {
@@ -127,16 +127,16 @@
       "id": "com.cams.studiobeta",
       "slug": "cams-beta",
       "name": "CAMS Studio Beta",
-      "version": "2.21.0",
-      "date": "2027-01-01",
-      "title": "Atualização v2.21.0",
+      "version": "2.21.1",
+      "date": "2027-01-02",
+      "title": "Atualização v2.21.1",
       "notes": [
-        "No Tracker, escolha Texto ou outra camada. Depois de rastrear, arraste o anzol até o texto na lista e defina a partir de qual quadro ele deve seguir o alvo, mantendo a posição escolhida."
+        "O desfoque de 180° e 360° do Tracker agora reconhece o efeito Transformar em português e preserva a configuração de escala ao desfazer."
       ],
-      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.21.0-beta/cams-beta-v2.21.0-update.zip",
-      "sha256": "3476d30d738ffa1b5b9e54f064b0e8c6821b49d9a79a6f19efd29c0bb64ff797",
+      "zipUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.21.1-beta/cams-beta-v2.21.1-update.zip",
+      "sha256": "f3d86a4a9f74b85ecfd4ec0206e2cc0e6fac677c8cdd98157002c9b9071b0a27",
       "preservePaths": [],
-      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.21.0-beta/CAMS-Studio-Beta-2.21.0-Windows-x64.exe"
+      "installerUrl": "https://github.com/camsaudiovisual/premiere-plugins-releases/releases/download/v2.21.1-beta/CAMS-Studio-Beta-2.21.1-Windows-x64.exe"
     }
   }
 }
